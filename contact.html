@@ -24,6 +24,7 @@
     <!-- The next two lines link the local CSS and JavaScript files created by me -->
     <link rel="stylesheet" href="contactstyle.css">
     <script type="text/javascript" src="darkmode.js" defer></script>
+    <script type="text/javascript" src="contactScripts.js" defer></script>
     
 </head>
 <body>
@@ -75,7 +76,7 @@
      Should be noted that my email is a placeholder, when marking this, please fill out the form and submit the form with
     the plug in Live Server by Ritwick Dey otherwise the email will not work. Ask me to send a screen shot back to you of the email so you can confirm it works please -->
     <!-- Code for emailing the form from A Designer Who Codes, https://www.youtube.com/watch?v=Yg6POD0M30w&t=243s, 2021 -->
-        <form action="https://formsubmit.co/riley.everett@student.torrens.edu.au" method="POST">
+        <form id="emailform" action="https://formsubmit.co/riley.everett@student.torrens.edu.au" method="POST">
             <!-- Creats a heading three with text prompting the user to email the Church -->
             <h3>Get in touch!</h3>
             <!-- The following sets a type of input they are and their ID with a name, then sets a place holder so the user knows which
@@ -89,7 +90,8 @@
             <!-- Similar to input however textarea allows for more space for the user to write their email -->
             <textarea id="message" name="message" rows="4" placeholder="How can we help you?"></textarea>
             <!-- Attaches a button with the type submit and id submitbutton to finilise and send the inputs in the form into an email -->
-            <button type="submit" id="submitbutton">Send</button>
+             <!-- onclick="AreYouSure"()" Links the function to the accociated javascript for the popup message -->
+            <button type="submit" id="submitbutton" onclick="AreYouSure()">Send</button>
         </form>   
         </div>
 </body>
