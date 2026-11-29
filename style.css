@@ -11,15 +11,13 @@
 .darkmode{
     --bs-body-font-family: 'Roboto', sans-serif;
     --base-blackTowhite: white;
-    --base-whiteToblack: black;
-    --base-introbackground: rgb(82, 16, 73);
+    --base-whiteToblack: rgb(53, 50, 50);
 
 }
 
 /* Sets colours for the intro-container */
 #intro-container {
   background-color: var(--base-introbackground);
-  color: var(--base-blackTowhite);
   border: 2px solid white;
 }
 /* Sets colours for the about container */
