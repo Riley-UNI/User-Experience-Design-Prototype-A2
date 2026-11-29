@@ -20,7 +20,7 @@
 #intro-container {
   background-color: var(--base-introbackground);
   color: var(--base-blackTowhite);
-  
+  border: 2px solid white;
 }
 /* Sets colours for the about container */
 #about-container {
