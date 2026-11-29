@@ -53,8 +53,9 @@ background-image: linear-gradient( rgba(99, 93, 93, 0.75)), url('Chapel_Photo.jp
   background-color: white;
   color: black;
   padding: 14px 28px;
-  font-size: 30px;
+  font-size:2.5vw;
   cursor: pointer;
+  
 }
 
 /* Colors and creates a rounded box around the button for the link to the contact page */
@@ -63,7 +64,7 @@ background-image: linear-gradient( rgba(99, 93, 93, 0.75)), url('Chapel_Photo.jp
   background-color: white;
   color: black;
   padding: 14px 28px;
-  font-size: 30px;
+  font-size:2.5vw;
   cursor: pointer;
 }
 
