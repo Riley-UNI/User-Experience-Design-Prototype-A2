@@ -28,4 +28,3 @@ themeSwitch.addEventListener("click", () => {
     // Asks if dark mode does not equal active, activate it, and an else to disable the darkmode
     darkmode !== "active" ? enableDarkmode() : disableDarkmode()
 })
-

@@ -26,6 +26,7 @@
     <script type="text/javascript" src="darkmode.js" defer></script>
     <script type="text/javascript" src="contactScripts.js" defer></script>
     
+    
 </head>
 <body>
  <header>
@@ -65,6 +66,7 @@
           <a class="nav-link" href="#">About</a>
           <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
           <a class="nav-link" href="#">Donate</a>
+          <a class="nav-link" target="_blank" href="https://www.youtube.com/@ManoChapel/streams">YouTube</a>
         </div>
       </div>
     </dialog>
@@ -84,11 +86,12 @@
              <!-- Important to note that Claude AI was used as this wasn't working however its contribution was very minor as all I had
               wrong was setting the name= varible was absent -->
               <!-- Input fields were sourced from The Code City, https://www.youtube.com/watch?v=-O5Nlvh2c8s&t=290s, 2025 -->
-            <input type="text" id="name" name="name" placeholder="Your name" required>
-            <input type="email" id="email" name="email" placeholder="Email" required>
-            <input type="text" id="subject" name="_subject" placeholder="Subject" required>
+               <!-- Added auto complete off for extra security, sourced from W3Schools https://www.w3schools.com/howto/howto_html_autocomplete_off.asp n.d-a -->
+            <input type="text" autocomplete="off" id="name" name="name" placeholder="Your name" required>
+            <input type="email" autocomplete="off" id="email" name="email" placeholder="Email" required>
+            <input type="text" autocomplete="off" id="subject" name="_subject" placeholder="Subject" required>
             <!-- Similar to input however textarea allows for more space for the user to write their email -->
-            <textarea id="message" name="message" rows="4" placeholder="How can we help you?"></textarea>
+            <textarea id="message" autocomplete="off" name="message" rows="4" placeholder="How can we help you?"></textarea>
             <!-- Attaches a button with the type submit and id submitbutton to finilise and send the inputs in the form into an email -->
              <!-- onclick="AreYouSure"()" Links the function to the accociated javascript for the popup message -->
             <button type="submit" id="submitbutton" onclick="AreYouSure()">Send</button>
