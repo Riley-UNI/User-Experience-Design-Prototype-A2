@@ -68,7 +68,7 @@ form input, form textarea{
 /* Styles the submit button with its size, color and bold text to make the submit button easy to read and understand */
 form button{
     padding: 15px;
-    background: red;
+    background: black;
     color: white;
     font-size: 18px;
     font-weight: bold;
@@ -111,4 +111,29 @@ form button{
 /* Switches the sun icon for the moon icon back again */
 .darkmode #theme-switch svg:last-child{
     display: block;
+}
+
+/* Colours each label correctly for input field, changes with dark-mode */
+#labelName
+{
+    color: var(--base-blackTowhite);
+    font-weight: bold;
+}
+
+#labelEmail
+{
+    color: var(--base-blackTowhite);
+    font-weight: bold;
+}
+
+#labelSubject
+{
+    color: var(--base-blackTowhite);
+    font-weight: bold;
+}
+
+#labelBody
+{
+    color: var(--base-blackTowhite);
+    font-weight: bold;
 }
