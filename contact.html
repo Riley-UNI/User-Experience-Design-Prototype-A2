@@ -78,7 +78,7 @@
      Should be noted that my email is a placeholder, when marking this, please fill out the form and submit the form with
     the plug in Live Server by Ritwick Dey otherwise the email will not work. Ask me to send a screen shot back to you of the email so you can confirm it works please -->
     <!-- Code for emailing the form from A Designer Who Codes, https://www.youtube.com/watch?v=Yg6POD0M30w&t=243s, 2021 -->
-        <form id="emailform" action="https://formsubmit.co/riley.everett@student.torrens.edu.au" method="POST">
+        <form id="emailform" name="Eform" action="https://formsubmit.co/riley.everett@student.torrens.edu.au" onsubmit="return validateForm()" method="POST">
             <!-- Creats a heading three with text prompting the user to email the Church -->
             <h3>Get in touch with our Pastor Jared!</h3>
             <!-- The following sets a type of input they are and their ID with a name, then sets a place holder so the user knows which
@@ -87,9 +87,9 @@
               wrong was setting the name= varible was absent -->
               <!-- Input fields were sourced from The Code City, https://www.youtube.com/watch?v=-O5Nlvh2c8s&t=290s, 2025 -->
                <!-- Added auto complete off for extra security, sourced from W3Schools https://www.w3schools.com/howto/howto_html_autocomplete_off.asp n.d-a -->
-            <input type="text" autocomplete="off" id="name" name="name" placeholder="Your name" required>
-            <input type="email" autocomplete="off" id="email" name="email" placeholder="Email" required>
-            <input type="text" autocomplete="off" id="subject" name="_subject" placeholder="Subject" required>
+            <input type="text" autocomplete="off" id="name" name="name" placeholder="Your name" >
+            <input type="email" autocomplete="off" id="email" name="email" placeholder="Email">
+            <input type="text" autocomplete="off" id="subject" name="_subject" placeholder="Subject">
             <!-- Similar to input however textarea allows for more space for the user to write their email -->
             <textarea id="message" autocomplete="off" name="message" rows="4" placeholder="How can we help you?"></textarea>
             <!-- Attaches a button with the type submit and id submitbutton to finilise and send the inputs in the form into an email -->
