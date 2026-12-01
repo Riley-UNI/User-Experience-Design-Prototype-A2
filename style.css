@@ -31,7 +31,7 @@ without overflowing */
 to get it to function better and optimal */
 /* The same rgba function was also from this source W3Schools, https://www.w3schools.com/css/css3_colors.asp, n.d.-a */
 #end-container {
-background-image: linear-gradient( rgba(99, 93, 93, 0.75)), url('Chapel_Photo.jpg'); background-size: cover; background-position: center; min-height: 300px;
+background-image: linear-gradient( rgba(99, 93, 93, 0.75)), url('Chapel_Photo.webp'); background-size: cover; background-position: center; min-height: 300px;
   color: white;
 }
 

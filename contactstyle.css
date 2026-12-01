@@ -33,7 +33,7 @@ to get it to function better and optimal */
 #main-container {
   width: 100vw;
   height: 100vh;
-background-image: linear-gradient( rgba(99, 93, 93, 0.75)), url('Chapel_Photo.jpg'); background-size: cover; background-position: center;
+background-image: linear-gradient( rgba(99, 93, 93, 0.75)), url('Chapel_Photo.webp'); background-size: cover; background-position: center;
   display: flex;
   align-items: center;
   justify-content: center;
