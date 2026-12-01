@@ -1,6 +1,6 @@
 // Allows for a pop-up message to appear for confirmation of an Email being sent
 // Code sourced from (For Assessment 3, hence why resources from the same place, will have a letter signifiying which resourece it comes from. It will double up as Assessment 2 also had multiple instances of W3Schools for example)
-// W3Schools, https://www.w3schools.com/js/js_popup.asp, n.d.-d, W3Schools, https://www.w3schools.com/jsref/met_loc_reload.asp, n.d.-e 
+// W3Schools, https://www.w3schools.com/js/js_popup.asp, n.d.-e, W3Schools, https://www.w3schools.com/jsref/met_loc_reload.asp, n.d.-f 
 function AreYouSure() {
   if (confirm("Are you sure you wish to send this Emai?")) {
   } else {
@@ -10,7 +10,7 @@ function AreYouSure() {
 
 // Creates a function where each form will be validated using custom parameters
 // Sets it so all fields must be filled and all forms must follow their designated length
-// The name requirement was retrieved from W3Schools, https://www.w3schools.com/js/js_validation.asp, n.d-c
+// The name requirement was retrieved from W3Schools, https://www.w3schools.com/js/js_validation.asp, n.d-d
 // Other if statements which contain namefield.length for example used Gemini AI to create as I could not find any other solution
 // It allows for input fields to not go under or over a given length
 
